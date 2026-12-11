@@ -1,4 +1,7 @@
-# MyFirstProject-
-My first coding project in vs code
-## my learnig journey
-l am learning git and git hub
+# My First Python Project
+
+This is my first Python project.
+
+## Features
+- Addition calculator
+- Python practice
